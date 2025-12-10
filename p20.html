@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>
+            p20
+        </title>
+    </head>
+    <body>
+        <h1> p20</h1>
+        <p id="hello"></p>
+        <p id="demo"></p>
+        <script>
+            class sport {
+                constructor(type) {
+                    this.sportname = type;
+                }
+                present() {
+                    return "i play" + this.sportname;
+                }
+            }
+            class sport2 extends sport {
+                constructor(type, what) {
+                    super(type);
+                    this.secondsportname = what;
+
+                }
+                show() {
+                    return this.present() + ", also I play " + this.secondsportname;
+                }
+                static hi(){
+                    return "hi";
+                }
+            }
+             document.getElementById("hello").innerHTML = sport2.hi();
+            let obj = new sport2("basketball", "volleyball");
+            document.getElementById("demo").innerHTML = obj.show();
+            </script>
+    </body>
+</html>
